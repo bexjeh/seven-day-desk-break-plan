@@ -10,6 +10,7 @@ import { join } from "node:path";
 // clock time, carries all four elements (stretch, eye rest,
 // posture, breathing reset), and ends with a Sunday full reset
 // that replays the week's best move. Gate 1-1000 chars.
+// The ladder's trick is the clock: a named time each day turns a good intention into an appointment you keep.
 const PLAN = `THE 9-TO-5 UNWIND LADDER — 7 days, 5 min each, no equipment. Each day builds on the last. Move gently; stop if it hurts.
 Day 1 — Unstick (Mon 10:00): shoulder rolls 10x back, chin tucks 8x hold 3s, neck half-circles. Eyes: gaze far 20s, blink 10x. Breathe in 4, out 6, 4x.
 Day 2 — Eyes (Tue 11:30): 20-20-20: gaze 20 feet away 20s, 3x. Palm eyes 20s. Neck bends 10s/side. Breathe 4x.
