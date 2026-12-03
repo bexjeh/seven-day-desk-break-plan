@@ -1,0 +1,1 @@
+{"description":"Seven-Day Desk-Break Plan — a 7-day desk-break ladder for office workers, 5 minutes a day, no equipment, for make.fun","license":"MIT","name":"seven-day-desk-break-plan","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
